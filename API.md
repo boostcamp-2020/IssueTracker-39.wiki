@@ -1,0 +1,70 @@
+## API 기본 URL
+- /api/
+
+## Auth
+- /auth/
+- passport 검증 X 토큰 발급
+
+| URL | Method | Description |
+| --- | ------ | ------------|
+| /login | POST | 로컬 로그인 |
+| /github | GET | Github 로그인 |
+
+## ISSUE APIs
+- /issue/
+
+| URL | Method | Description |
+| --- | ------ | ------------|
+| /list | GET | 전체 리스트 받아오기(Content 제외) |
+| /:idx | GET | 1개의 issue 받아오기 |
+| /:idx/title | PUT | idx로 issue title 수정 |
+| /:idx/content | PUT | idx로 issue content 수정 |
+| /:idx | DELETE | idx로 issue 삭제 |
+| / | POST   | 새로운 issue 생성 |
+| /image | POST | 이미지 추가 |
+
+## Comment APIs
+- /comment/
+
+| URL | Method | Description |
+| --- | ------ | ------------|
+| /list/:issueIdx | GET | issue의 comment 리스트 받아오기 |
+| / | POST | 새로운 comment 생성 |
+| /:idx | DELETE | comment 삭제 |
+
+
+## Label APIs
+- /label/
+
+| URL | Method | Description |
+| --- | ------ | ------------|
+| /list | GET | Label 리스트 받아오기 |
+| / | POST | Label 추가 |
+| /:idx | PUT | Label 수정 |
+| /:idx | DELETE | Label 삭제 |
+
+
+## Milestone APIs
+- /milestone/
+
+| URL | Method | Description |
+| --- | ------ | ------------|
+| /list | GET | Milestone 리스트 받아오기 |
+| / | POST | Milestone 추가 |
+| /:idx | PUT | Milestone 수정 |
+| /:idx | DELETE | Milestone 삭제 |
+
+
+## Assignee APIs
+- /assignee/
+
+| URL | Method | Description |
+| --- | ------ | ------------|
+| /list | GET | Assignee 리스트 받아오기 |
+| / | POST | Assignee 추가 |
+| /:idx | PUT | Assignee 수정 |
+| /:idx | DELETE | Assignee 삭제 |
+
+
+## 남겨진 과제
+- 멘션
