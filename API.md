@@ -29,6 +29,7 @@
 | URL | Method | Description |
 | --- | ------ | ------------|
 | /list/:issueIdx | GET | issue의 comment 리스트 받아오기 |
+| /list/author/:userIdx | GET | 유저별 comment 리스트 받아오기 |
 | / | POST | 새로운 comment 생성 |
 | /:idx | DELETE | comment 삭제 |
 
