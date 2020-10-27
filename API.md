@@ -17,10 +17,12 @@
 | --- | ------ | ------------|
 | /list | GET | 전체 리스트 받아오기(Content 제외) |
 | /:idx | GET | 1개의 issue 받아오기 |
-| /:idx/title | PUT | idx로 issue title 수정 |
-| /:idx/content | PUT | idx로 issue content 수정 |
+| /title/:idx | PUT | idx로 issue title 수정 |
+| /content/:idx | PUT | idx로 issue content 수정 |
 | /:idx | DELETE | idx로 issue 삭제 |
 | / | POST   | 새로운 issue 생성 |
+| /open | PUT | issue idx들을 이용, issue의 상태를 Open으로 변경 |
+| /close | PUT | issue idx들을 이용, issue의 상태를 Open으로 변경 |
 | /image | POST | 이미지 추가 |
 
 ## Comment APIs
