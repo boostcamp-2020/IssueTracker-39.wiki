@@ -3,6 +3,7 @@
 
 ## Auth
 - /auth/
+- 로그인을 위한 API
 - passport 검증 X 토큰 발급
 
 | URL | Method | Description |
@@ -67,7 +68,3 @@
 | / | POST | Assignee 추가 |
 | /:idx | PUT | Assignee 수정 |
 | /:idx | DELETE | Assignee 삭제 |
-
-
-## 남겨진 과제
-- 멘션
