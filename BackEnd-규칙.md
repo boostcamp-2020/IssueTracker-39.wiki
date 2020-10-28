@@ -8,9 +8,11 @@ Controller는 직접적으로 ORM을 호출하여 사용할 수 없다.
 Controller에 들어가는 정보 (파라미터,쿼리,JSON) 에 대한 검증과
 
 값을 Controller가 원하는 형태의 정보로 가공하여 전달하는 역할
+
 (
-ex : 문자열 숫자를 숫자로 가공하는 
 ```js
+ex : 문자열 숫자를 숫자로 가공하는 미들웨어
+
 function stringToInteger(req,res,next){
   let stringInt = req.query.data;
   req.query.data = parseInt(param);
