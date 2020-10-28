@@ -36,6 +36,8 @@ function failure(req,res,next){
 검증에 실패하면 res을 호출하는것도 가능하다.
 
 ### Service
-매개변수를 바탕으로 원하는 정보를 재가공 하는 역할
+Controller가 원하는 정보를 만들어 재공하는 역할
+
 Service가 Service를 호출하는것은 가능하다.
+
 Service가 Middlewares나 Controller을 호출하는것은 불가능하다.
