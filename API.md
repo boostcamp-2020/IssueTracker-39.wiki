@@ -26,6 +26,12 @@
 | /close | PUT | issue idx들을 이용, issue의 상태를 Open으로 변경 |
 | /image | POST | 이미지 추가 |
 
+- `/list`
+   - response  
+     ```json
+     {"1":{"idx":1,"author":1,"title":"title1","createdTime":"2020-10-27T09:52:39.000Z","closedTime":null,"status":true,"milestoneIdx":1},
+     "2":{"idx":2,"author":1,"title":"title2","createdTime":"2020-10-27T09:52:39.000Z","closedTime":null,"status":true,"milestoneIdx":1}}
+     ```
 ## Comment APIs
 - /comment/
 
