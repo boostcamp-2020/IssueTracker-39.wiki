@@ -16,7 +16,9 @@ function stringToInteger(req,res,next){
   req.query.data = parseInt(param);
   next();
 }
-```,
+```
+
+
 ex : 검증에 실패하여 res을 보내는 미들웨어
 ```js
 function failure(req,res,next){
