@@ -1,7 +1,8 @@
 ### Controller
 router을 의미함.
-Controller는 Service들을 호출해서 사용자에게 원하는 정보를 받아온후.
-res을 호출하여 정보를 제공한다.
+
+Controller는 Service들을 호출해서 사용자에게 원하는 정보를 받아온후 res을 호출하여 정보를 제공한다.
+
 Controller는 직접적으로 ORM을 호출하여 사용할 수 없다.
 
 ### Middlewares
