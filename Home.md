@@ -3,10 +3,10 @@
 
 ### 팀원
 
-- 김영근 lacomaco
-- 문석암 mon823
-- 이연정 yyjjjj
-- 이호진 EarlyHail
+- 김영근 @lacomaco
+- 문석암 @mon823
+- 이연정 @yyjjjj
+- 이호진 @EarlyHail
 
 <details>
 <summary>목차</summary>
