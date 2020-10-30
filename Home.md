@@ -24,7 +24,7 @@
 ## Github 주소
 [GitHub](https://github.com/boostcamp-2020/IssueTracker-39)
 
-##팀 그라운드 룰 만들기
+## 팀 그라운드 룰 만들기
 ### 미팅 방법
 - zoom
     - 슬랙과 함께 빠른 피드백 지향
