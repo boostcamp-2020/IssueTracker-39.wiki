@@ -3,10 +3,10 @@
 
 ### 팀원
 
-- 김영근 lacomaco
-- 문석암 mon823
-- 이연정 yyjjjj
-- 이호진 EarlyHail
+- 김영근 [@lacomaco](https://github.com/lacomaco)
+- 문석암 [@mon823](https://github.com/mon823)
+- 이연정 [@yyjjjj](https://github.com/yyjjjj)
+- 이호진 [@EarlyHail](https://github.com/EarlyHail)
 
 <details>
 <summary>목차</summary>
