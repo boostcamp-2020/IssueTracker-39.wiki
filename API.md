@@ -1,7 +1,4 @@
 ## 목차
-<details>
-<summary>목차</summary>
-<div markdown="1">
 
 **[API 기본 URL](#API-기본-URL)**
 
@@ -17,9 +14,6 @@
 
 **[Assignee APIs](#Assignee-APIs)**
 
-
-</div>
-</details>
 
 ## API 기본 URL
 - /api/
