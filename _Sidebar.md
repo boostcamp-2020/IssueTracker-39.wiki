@@ -1,0 +1,40 @@
+## Team 40
+
+[개요](https://github.com/boostcamp-2020/IssueTracker-39/wiki/39%EC%A1%B0-3%EC%A3%BC-%EA%B7%B8%EB%A3%B9%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8) <br/>
+
+## 문서
+
+[API](https://github.com/boostcamp-2020/IssueTracker-39/wiki/API) <br />
+[DB Schema](https://github.com/boostcamp-2020/IssueTracker-39/wiki/DB-Schema) <br />
+[BackEnd 규칙](https://github.com/boostcamp-2020/IssueTracker-39/wiki/BackEnd-%EA%B7%9C%EC%B9%99) <br/>
+[요구사항 분석](https://github.com/boostcamp-2020/IssueTracker-39/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EB%B6%84%EC%84%9D)<br />
+[화면 요구사항](https://github.com/boostcamp-2020/IssueTracker-39/wiki/%ED%99%94%EB%A9%B4-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD)<br />
+
+## Dayily Scrum
+
+<details>
+    <summary>Week 1</summary>
+    <ul>
+        <li><a href='https://www.notion.so/week1-day2-af08a79167c546858a7157ab65b2cbc5'>회의록(201027)</a></li>
+        <li><a href='https://www.notion.so/week1-day3-53560f1fcc81458497eead5bb6ec839c'>회의록(201028)</a></li>
+        <li><a href='https://www.notion.so/week1-day4-1c7edc2494d6462bb463b315897bc8a4'>회의록(201029)</a></li>
+        <li><a href='https://www.notion.so/week1-day5-0505b710254642ecaffc83029386d77e'>회의록(201029)</a></li>
+        <li><a href='https://github.com/boostcamp-2020/IssueTracker-39/wiki/%ED%8C%80%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-1%EC%A3%BC%EC%B0%A8-%EA%B8%88%EC%9A%94%EC%9D%BC-Peer-19'>피어세션(201030)</a></li>
+    </ul>
+
+</details>
+
+<details>
+    <summary>Week 2</summary>
+
+
+</details>
+
+<details>
+    <summary>Week 3</summary>
+
+
+</details>
+
+
+## 기술 공유
