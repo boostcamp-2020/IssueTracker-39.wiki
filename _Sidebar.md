@@ -18,7 +18,7 @@
         <li><a href='https://www.notion.so/week1-day2-af08a79167c546858a7157ab65b2cbc5'>회의록(201027)</a></li>
         <li><a href='https://www.notion.so/week1-day3-53560f1fcc81458497eead5bb6ec839c'>회의록(201028)</a></li>
         <li><a href='https://www.notion.so/week1-day4-1c7edc2494d6462bb463b315897bc8a4'>회의록(201029)</a></li>
-        <li><a href='https://www.notion.so/week1-day5-0505b710254642ecaffc83029386d77e'>회의록(201029)</a></li>
+        <li><a href='https://www.notion.so/week1-day5-0505b710254642ecaffc83029386d77e'>회의록(201030)</a></li>
         <li><a href='https://github.com/boostcamp-2020/IssueTracker-39/wiki/%ED%8C%80%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-1%EC%A3%BC%EC%B0%A8-%EA%B8%88%EC%9A%94%EC%9D%BC-Peer-19'>피어세션(201030)</a></li>
     </ul>
 
