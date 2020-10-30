@@ -1,6 +1,6 @@
 ## Team 40
 
-[개요](https://github.com/boostcamp-2020/IssueTracker-39/wiki/39%EC%A1%B0-3%EC%A3%BC-%EA%B7%B8%EB%A3%B9%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8) <br/>
+[개요](https://github.com/boostcamp-2020/IssueTracker-39/wiki/) <br/>
 
 ## 문서
 
