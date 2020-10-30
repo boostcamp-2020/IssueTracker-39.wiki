@@ -1,4 +1,4 @@
-## Team 40
+## Team 39
 
 [개요](https://github.com/boostcamp-2020/IssueTracker-39/wiki/) <br/>
 
