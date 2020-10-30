@@ -1,18 +1,18 @@
 ## 목차
 
-**[API 기본 URL](#API-기본-URL)**
+- **[API 기본 URL](#API-기본-URL)**
 
-**[Auth](#Auth)**
+- **[Auth](#Auth)**
 
-**[ISSUE APIs](#ISSUE-APIs)**
+- **[ISSUE APIs](#ISSUE-APIs)**
 
-**[Comment APIs](#Comment-APIs)**
+- **[Comment APIs](#Comment-APIs)**
 
-**[Label APIs](#Label-APIs)**
+- **[Label APIs](#Label-APIs)**
 
-**[Milestone APIs](#Milestone-APIs)**
+- **[Milestone APIs](#Milestone-APIs)**
 
-**[Assignee APIs](#Assignee-APIs)**
+- **[Assignee APIs](#Assignee-APIs)**
 
 
 ## API 기본 URL
