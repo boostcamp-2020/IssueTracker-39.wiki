@@ -105,6 +105,22 @@
 | / | POST | 새로운 comment 생성 |
 | /:idx | DELETE | comment 삭제 |
 
+## Author APIs
+- /author/
+
+| URL | Method | Description |
+| --- | ------ | ------------|
+| /list | GET | Author 리스트 받아오기 |
+
+- `/list`
+   - response
+```
+[
+  {"userId": "boost"},
+  {"userId": "camp@connect.com"},
+  {"userId": "test"}
+]
+```
 
 ## Label APIs
 - /label/
