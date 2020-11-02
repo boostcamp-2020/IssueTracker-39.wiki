@@ -133,7 +133,7 @@
 | /:idx | DELETE | Label 삭제 |
 
 - `/list`
-
+  - response
 ```json
 [
     {
