@@ -132,6 +132,20 @@
 | /:idx | PUT | Label 수정 |
 | /:idx | DELETE | Label 삭제 |
 
+- `/list`
+
+```json
+[
+    {
+        "idx": 1,
+        "title": "backend",
+        "color": "green",
+        "description": "백앤드 태그입니다."
+    },
+    ...
+]
+```
+
 
 ## Milestone APIs
 - /milestone/
