@@ -45,8 +45,8 @@
 
 - `/list`
    - response  
-     ```
-     [
+```
+[
     {
         "idx": 1,
         "author": 1,
@@ -93,8 +93,8 @@
         ]
     },
     ...
-  }
-     ```
+]
+```
 ## Comment APIs
 - /comment/
 
