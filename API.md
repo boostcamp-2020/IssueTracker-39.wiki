@@ -46,8 +46,54 @@
 - `/list`
    - response  
      ```json
-     {"1":{"idx":1,"author":1,"title":"title1","createdTime":"2020-10-27T09:52:39.000Z","closedTime":null,"status":true,"milestoneIdx":1},
-     "2":{"idx":2,"author":1,"title":"title2","createdTime":"2020-10-27T09:52:39.000Z","closedTime":null,"status":true,"milestoneIdx":1}}
+     [
+    {
+        "idx": 1,
+        "author": 1,
+        "title": "title1",
+        "createdTime": "2020-10-27T09:52:39.000Z",
+        "closedTime": null,
+        "status": true,
+        "milestone": {
+            "title": "milestone1"
+        },
+        "labels": [
+            {
+                "title": "backend",
+                "color": "green",
+                "issueLabel": {
+                    "issueIdx": 1,
+                    "labelIdx": 1
+                }
+            },
+            {
+                "title": "frontend",
+                "color": "blue",
+                "issueLabel": {
+                    "issueIdx": 1,
+                    "labelIdx": 2
+                }
+            },
+            {
+                "title": "important",
+                "color": "red",
+                "issueLabel": {
+                    "issueIdx": 1,
+                    "labelIdx": 3
+                }
+            },
+            {
+                "title": "error",
+                "color": "lightred",
+                "issueLabel": {
+                    "issueIdx": 1,
+                    "labelIdx": 4
+                }
+            }
+        ]
+    },
+    ...
+  }
      ```
 ## Comment APIs
 - /comment/
