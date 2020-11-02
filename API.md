@@ -49,7 +49,7 @@
 [
     {
         "idx": 1,
-        "author": 1,
+        "user": {"userId": "test"},
         "title": "title1",
         "createdTime": "2020-10-27T09:52:39.000Z",
         "closedTime": null,
