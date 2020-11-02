@@ -45,7 +45,7 @@
 
 - `/list`
    - response  
-     ```json
+     ```
      [
     {
         "idx": 1,
