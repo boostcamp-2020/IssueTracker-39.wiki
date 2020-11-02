@@ -27,7 +27,9 @@
 
 <details>
     <summary>Week 2</summary>
-
+    <ul>
+        <li><a href='https://www.notion.so/2-a713524cf2824a658b3992fcbf13c05e'>스프린트기획(201102)</a></li>
+    </ul>
 
 </details>
 
