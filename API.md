@@ -157,7 +157,7 @@
 | /:idx | PUT | Milestone 수정 |
 | /:idx | DELETE | Milestone 삭제 |
 
-- /list/
+- ```/list/```
    - response
 ```
 [
