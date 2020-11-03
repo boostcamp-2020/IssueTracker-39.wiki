@@ -185,3 +185,15 @@
 | / | POST | Assignee 추가 |
 | /:idx | PUT | Assignee 수정 |
 | /:idx | DELETE | Assignee 삭제 |
+
+- /List
+  - response
+```json
+[
+    {
+        "idx": 2,
+        "userId": "boost"
+    },
+    ...
+]
+```
