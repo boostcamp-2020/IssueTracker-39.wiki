@@ -157,6 +157,24 @@
 | /:idx | PUT | Milestone 수정 |
 | /:idx | DELETE | Milestone 삭제 |
 
+- /list/
+   - response
+```
+[
+    {
+        "idx": 1,
+        "title": "milestone1",
+        "description": "description1",
+        "dueDate": "2020-11-02T09:28:04.000Z"
+    },
+    {
+        "idx": 2,
+        "title": "milestone2",
+        "description": "description2",
+        "dueDate": "2020-11-02T09:28:04.000Z"
+    }
+]
+```
 
 ## Assignee APIs
 - /assignee/
