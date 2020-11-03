@@ -186,7 +186,7 @@
 | /:idx | PUT | Assignee 수정 |
 | /:idx | DELETE | Assignee 삭제 |
 
-- /List
+- ```/List```
   - response
 ```json
 [
