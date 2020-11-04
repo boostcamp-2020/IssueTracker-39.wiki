@@ -9,6 +9,7 @@
 [BackEnd 규칙](https://github.com/boostcamp-2020/IssueTracker-39/wiki/BackEnd-%EA%B7%9C%EC%B9%99) <br/>
 [요구사항 분석](https://github.com/boostcamp-2020/IssueTracker-39/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EB%B6%84%EC%84%9D)<br />
 [화면 요구사항](https://github.com/boostcamp-2020/IssueTracker-39/wiki/%ED%99%94%EB%A9%B4-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD)<br />
+[Filter 도식](https://github.com/boostcamp-2020/IssueTracker-39/wiki/Filter-%EB%8F%84%EC%8B%9D)<br />
 
 ## Daily Scrum
 
