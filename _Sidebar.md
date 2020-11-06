@@ -33,7 +33,7 @@
         <li><a href='https://www.notion.so/Week2-day2-4ef6dab27c974eb790369568794def86'>회의록(201103)</a></li>
         <li><a href='https://www.notion.so/Week2-day3-c0ba698222ed48aca001442c4917af34'>회의록(201104)</a></li>
         <li><a href='https://www.notion.so/Week2-day4-bbce7164239047bd9b02a573b7666b4c'>회의록(201105)</a></li>
-        <li><a href='https://www.notion.so/Week2-day5-c6c153d3a0264e60a7681631065df80b'>호의록(201106)</a></li>
+        <li><a href='https://www.notion.so/Week2-day5-c6c153d3a0264e60a7681631065df80b'>회의록(201106)</a></li>
     </ul>
 
 </details>
