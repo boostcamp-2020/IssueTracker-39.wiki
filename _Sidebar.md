@@ -35,6 +35,7 @@
         <li><a href='https://www.notion.so/Week2-day4-bbce7164239047bd9b02a573b7666b4c'>회의록(201105)</a></li>
         <li><a href='https://www.notion.so/Week2-day5-c6c153d3a0264e60a7681631065df80b'>회의록(201106)</a></li>
         <li><a href='https://github.com/boostcamp-2020/IssueTracker-39/wiki/%EA%B7%B8%EB%A3%B9%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-Week2-%ED%94%BC%EC%96%B4-%EC%84%B8%EC%85%98-Team-Peer28'>피어세션(201106)</a></li>
+        <li><a href='https://www.notion.so/Week2-65a388428f504fd28964f74939d63e2f'>주간회의(201106)</a></li>
     </ul>
 
 </details>
