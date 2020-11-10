@@ -257,6 +257,7 @@
 | / | POST | Milestone 추가 |
 | /:idx | PUT | Milestone 수정 |
 | /:idx | DELETE | Milestone 삭제 |
+| /close | PUT | 마일스톤 닫음 |
 
 - ```/list/```
    - response
