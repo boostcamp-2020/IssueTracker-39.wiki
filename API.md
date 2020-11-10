@@ -277,6 +277,27 @@
 ]
 ```
 
+- ```[POST] / ```
+-request
+```
+{
+  "title":string,
+  "date":dateFormat[optional],
+  "description":string[optional]
+}
+```
+- response
+```json
+{
+    "newMilestone": {
+        "opened": true,
+        "idx": 4,
+        "title": "milestone3",
+        "description": "안녕하세요",
+        "dueDate": "2020-11-10T11:50:44.572Z"
+    }
+}
+```
 ## Assignee APIs
 - /assignee/
 
