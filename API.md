@@ -293,7 +293,15 @@
 ```
 -```[DELETE] /:idx```
 - request
+```json
+no body
+```
 - response
+```json
+{
+    "deletedMilestone": 1
+}
+```
 - ```/list/```
    - response
 ```
