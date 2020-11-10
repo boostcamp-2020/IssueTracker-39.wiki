@@ -259,6 +259,28 @@
 | /:idx | DELETE | Milestone 삭제 |
 | /close | PUT | 마일스톤 닫음 |
 
+-```[PUT]/close```
+- request
+```json
+{
+  "id":number
+}
+```
+- response
+```json
+{
+    "closedMilestone": [
+        1
+    ]
+}
+```
+-```[PUT] /:idx```
+- request
+- response
+
+-```[DELETE] /:idx```
+- request
+- response
 - ```/list/```
    - response
 ```
