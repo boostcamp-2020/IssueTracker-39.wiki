@@ -276,8 +276,21 @@
 ```
 -```[PUT] /:idx```
 - request
+```json
+{
+    "title":string,
+    "description":string,
+    "dueDate":dateFormat
+}
+```
 - response
-
+```json
+{
+    "updatedMilestone": [
+        1
+    ]
+}
+```
 -```[DELETE] /:idx```
 - request
 - response
