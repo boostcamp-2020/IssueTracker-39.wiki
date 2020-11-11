@@ -1,4 +1,5 @@
 
+
 ## 목차
 
 - **[API 기본 URL](#API-기본-URL)**
@@ -324,14 +325,14 @@
 | /:idx | DELETE | Milestone 삭제 |
 | /close | PUT | 마일스톤 닫음 |
 
--```[PUT]/close```
-- request
+- ```[PUT]/close```
+	- request
 ```json
 {
   "id":number
 }
 ```
-- response
+	- response
 ```json
 {
     "closedMilestone": [
@@ -339,8 +340,8 @@
     ]
 }
 ```
--```[PUT] /:idx```
-- request
+- ```[PUT] /:idx```
+	- request
 ```json
 {
     "title":string,
@@ -348,7 +349,7 @@
     "dueDate":dateFormat
 }
 ```
-- response
+	- response
 ```json
 {
     "updatedMilestone": [
@@ -356,12 +357,12 @@
     ]
 }
 ```
--```[DELETE] /:idx```
-- request
+- ```[DELETE] /:idx```
+	- request
 ```json
 no body
 ```
-- response
+	- response
 ```json
 {
     "deletedMilestone": 1
@@ -387,7 +388,7 @@ no body
 ```
 
 - ```[POST] / ```
--request
+	- request
 ```
 {
   "title":string,
@@ -395,7 +396,7 @@ no body
   "description":string[optional]
 }
 ```
-- response
+	- response
 ```json
 {
     "newMilestone": {
