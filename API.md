@@ -45,6 +45,11 @@
 | /close | PUT | issue idx들을 이용, issue의 상태를 Open으로 변경 |
 | /image | POST | 이미지 추가 |
 
+
+
+	 
+
+
 - `/list`
    - response  
 ```
@@ -217,6 +222,28 @@
 	"content":"본문"
 }
 ```
+- `/open`
+	- response
+ `true`
+	 - request
+```
+[
+	1,2,3...
+]
+(idx 값)
+```
+
+- `/close`
+	- response
+ `true`
+	 - request
+```
+[
+	1,2,3...
+]
+(idx 값)
+```
+
 ## Comment APIs
 - /comment/
 
@@ -376,17 +403,13 @@ no body
         "idx": 1,
         "title": "milestone1",
         "description": "description1",
-        "dueDate": "2020-11-02T09:28:04.000Z",
-        "openedIssues":0,
-        "closedIssues":0
+        "dueDate": "2020-11-02T09:28:04.000Z"
     },
     {
         "idx": 2,
         "title": "milestone2",
         "description": "description2",
-        "dueDate": "2020-11-02T09:28:04.000Z",
-        "openedIssues":0,
-        "closedIssues":0
+        "dueDate": "2020-11-02T09:28:04.000Z"
     }
 ]
 ```
