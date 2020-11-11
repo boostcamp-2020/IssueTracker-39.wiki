@@ -332,7 +332,7 @@
   "id":number
 }
 ```
-	- response
+- response
 ```json
 {
     "closedMilestone": [
@@ -349,7 +349,7 @@
     "dueDate":dateFormat
 }
 ```
-	- response
+- response
 ```json
 {
     "updatedMilestone": [
@@ -362,7 +362,7 @@
 ```json
 no body
 ```
-	- response
+- response
 ```json
 {
     "deletedMilestone": 1
@@ -396,7 +396,7 @@ no body
   "description":string[optional]
 }
 ```
-	- response
+- response
 ```json
 {
     "newMilestone": {
