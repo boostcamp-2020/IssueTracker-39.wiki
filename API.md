@@ -376,13 +376,17 @@ no body
         "idx": 1,
         "title": "milestone1",
         "description": "description1",
-        "dueDate": "2020-11-02T09:28:04.000Z"
+        "dueDate": "2020-11-02T09:28:04.000Z",
+        "openedIssues":0,
+        "closedIssues":0
     },
     {
         "idx": 2,
         "title": "milestone2",
         "description": "description2",
-        "dueDate": "2020-11-02T09:28:04.000Z"
+        "dueDate": "2020-11-02T09:28:04.000Z",
+        "openedIssues":0,
+        "closedIssues":0
     }
 ]
 ```
