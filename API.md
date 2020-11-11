@@ -244,6 +244,18 @@
 (idx 값)
 ```
 
+- `[POST] /image`
+  - request
+```json
+// multipart-form-data 형식이어야합니다.
+image:file
+``` 
+  -response
+```json
+{
+    "filename": "[!baP4YQkXVsVW233kvpngLinsEm8=1605083590917]"
+}
+```
 ## Comment APIs
 - /comment/
 
