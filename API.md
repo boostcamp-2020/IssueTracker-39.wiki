@@ -1,3 +1,4 @@
+
 ## 목차
 
 - **[API 기본 URL](#API-기본-URL)**
@@ -196,6 +197,25 @@
     ]
 }
 ```
+
+- `/title/:idx`
+ 	- response 
+```ture```
+	- request body
+```
+{
+	"title":"타이틀"
+}
+```
+- `/content/:idx`
+ 	- response 
+```ture```
+	- request body
+```
+{
+	"content":"본문"
+}
+```
 ## Comment APIs
 - /comment/
 
@@ -204,7 +224,52 @@
 | /list/:issueIdx | GET | issue의 comment 리스트 받아오기 |
 | /list/author/:userIdx | GET | 유저별 comment 리스트 받아오기 |
 | / | POST | 새로운 comment 생성 |
+| /:idx | PUT | comment 수정 |
 | /:idx | DELETE | comment 삭제 |
+
+- `/list:issueIdx`
+	- reponse
+```
+[
+    {
+        "idx": 3,
+        "content": "댓글 3등",
+        "createdTime": "2020-10-01T09:52:39.000Z",
+        "user": {
+            "userId": "test"
+        }
+    },
+    {
+        "idx": 10,
+        "content": "댓글 10등",
+        "createdTime": "2020-10-01T09:52:39.000Z",
+        "user": {
+            "userId": "boost"
+        }
+    }
+]
+```
+- `/`
+	- reponse
+	`true`
+	- request body
+ ```
+ {
+	"authorIdx":"작성자 Idx"
+	"issueIdx":"작성중인 Issue Idx"
+	"content":"본문"
+ }
+ ```
+- `/:idx`
+	- reponse
+	`true`
+	- request
+ ```
+ {
+	"content":"본문"
+ }
+ ```
+
 
 ## Author APIs
 - /author/
