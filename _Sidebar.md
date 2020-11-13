@@ -48,7 +48,8 @@
         <li><a href='https://www.notion.so/Week3-day2-dc183cce51ad4619b2cbe9a3e19eb39a'>회의록(201110)</a></li>
         <li><a href='https://www.notion.so/Week3-day3-0f795e490cc7481fb020dc6629106364'>회의록(201111)</a></li>
         <li><a href='https://www.notion.so/Week3-day4-0edccff6d5b54ed2ae7bb39b4ec733d7'>회의록(201112)</a></li>
-    </ul>
+        <li><a href='https://github.com/boostcamp-2020/IssueTracker-39/wiki/%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-week3-group-26'>피어세션-group26</a></li>
+</ul>
 
 
 </details>
