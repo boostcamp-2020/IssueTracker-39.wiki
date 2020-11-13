@@ -2,7 +2,7 @@
 
 ## 참여자 :family: 
 ### Group 26
-- J175 장우영 :person_with_blond_hair:
+- J175 장우영 :boy:
 - J202 차효준 :dog:
 <br>
 
