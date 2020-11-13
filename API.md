@@ -16,11 +16,10 @@
 
 ## API 기본 URL
 
-- /api/
+### /api/
 
 ## Auth
-
-- /auth/
+### /auth/
 - 로그인을 위한 API
 - passport 검증 X 토큰 발급
 
@@ -31,7 +30,7 @@
 
 ## ISSUE APIs
 
-- /issue/
+### /issue/
 
 | URL           | Method | Description                                      |
 | ------------- | ------ | ------------------------------------------------ |
@@ -44,7 +43,7 @@
 | /closed       | PUT    | issue idx들을 이용, issue의 상태를 Open으로 변경 |
 | /image        | POST   | 이미지 추가                                      |
 
-- `/list`
+- ### `/list`
     <details>
     <summary> <b>response</b> </summary> 
 
@@ -126,7 +125,7 @@
     </details>
 
 
-- `/:idx`
+- ### `/:idx`
 
     <details>
         <summary> <b>response</b></summary>
@@ -208,7 +207,7 @@
     
     </details>
 
-- `/title/:idx` 
+- ### `/title/:idx` 
 
     <details>
         <summary><b>세부사항</b></summary>
@@ -227,7 +226,7 @@
     
     </details>
     
-- `/content/:idx` 
+- ### `/content/:idx` 
 
     <details>
         <summary><b>세부사항</b></summary>
@@ -245,7 +244,7 @@
     ```
     </details>
 
-- `/open`
+- ### `/open`
 
     <details>
         <summary><b>세부사항</b></summary>
@@ -264,7 +263,7 @@
     
 
 
-- `/closed`
+- ### `/closed`
 
     <details>
         <summary><b>세부사항</b></summary>
@@ -282,7 +281,7 @@
     </details>
     
 
-- `[POST] /image`
+- ### `[POST] /image`
     <details>
         <summary><b>세부사항</b></summary>
 
@@ -306,7 +305,7 @@
 
 ## Comment APIs
 
-- /comment/
+### /comment/
 
 | URL                   | Method | Description                     |
 | --------------------- | ------ | ------------------------------- |
@@ -315,7 +314,7 @@
 | /                     | POST   | 새로운 comment 생성             |
 | /:idx                 | PUT    | comment 수정                    |
 
-- `/list:issueIdx`
+- ### `/list:issueIdx`
 
     <details>
         <summary><b>response</b></summary> 
@@ -343,7 +342,7 @@
     
     </details>
 
-- `/`
+- ### `/`
 
     <details>
         <summary><b>세부사항</b></summary> 
@@ -363,7 +362,7 @@
     </details>
     
 
-- `/:idx` 
+- ### `/:idx` 
 
     <details>
         <summary><b>세부사항</b></summary> 
@@ -382,13 +381,13 @@
 
 ## Author APIs
 
-- /author/
+### /author/
 
 | URL   | Method | Description            |
 | ----- | ------ | ---------------------- |
 | /list | GET    | Author 리스트 받아오기 |
 
-- `/list`
+- ### `/list`
     <details>
     <summary><b>response</b></summary>
 
@@ -404,7 +403,7 @@
 
 ## Label APIs
 
-- /label/
+### /label/
 
 | URL   | Method | Description           |
 | ----- | ------ | --------------------- |
@@ -413,7 +412,7 @@
 | /:idx | PUT    | Label 수정            |
 | /:idx | DELETE | Label 삭제            |
 
-- `/list`
+- ### `/list`
 
     <details>
         <summary><b>response</b></summary>
@@ -433,7 +432,7 @@
     </details>
     
     
-- `[POST]/`
+- ### `[POST]/`
 
     <details>
         <summary><b>세부사항</b></summary>
@@ -454,7 +453,7 @@
     ```
     </details>
     
-- `[PUT]/:idx`
+- ### `[PUT]/:idx`
 
     <details>
     <summary><b>세부사항</b></summary>
@@ -477,7 +476,7 @@
     
     </details>
 
-- `[DELETE]/:idx`
+- ### `[DELETE]/:idx`
   
     <details>
         <summary><b>세부사항</b></summary>
@@ -497,7 +496,7 @@
 
 ## Milestone APIs
 
-- /milestone/
+### /milestone/
 
 | URL    | Method | Description               |
 | ------ | ------ | ------------------------- |
@@ -507,7 +506,7 @@
 | /:idx  | DELETE | Milestone 삭제            |
 | /close | PUT    | 마일스톤 닫음             |
 
-- `[PUT]/close`
+- ### `[PUT]/close`
     <details>
     <summary><b>request</b></summary>
         
@@ -530,7 +529,7 @@
     
     </details>
 
-- `[PUT] /:idx`
+- ### `[PUT] /:idx`
     <details>
         <summary><b>request</b></summary>
         
@@ -555,7 +554,7 @@
         
     </details>
 
-- `[DELETE] /:idx`
+- ### `[DELETE] /:idx`
     <details>
         <summary><b>request</b></summary>
         
@@ -576,7 +575,7 @@
     
     </details>
 
-- `/list/`
+- ### `/list/`
     <details>
         <summary><b>response</b></summary>
         
@@ -605,7 +604,7 @@
     
     </details>
 
-- `[POST] / `
+- ### `[POST] / `
     <details>
         <summary><b>request</b></summary>
         
@@ -638,7 +637,7 @@
 
 ## Assignee APIs
 
-- /assignee/
+### /assignee/
 
 | URL   | Method | Description              |
 | ----- | ------ | ------------------------ |
@@ -647,7 +646,7 @@
 | /:idx | PUT    | Assignee 수정            |
 | /:idx | DELETE | Assignee 삭제            |
 
-- `/List`
+- ### `/List`
   
     <details>
         <summary><b>response</b></summary>
