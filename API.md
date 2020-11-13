@@ -39,23 +39,108 @@
 | /:idx         | GET    | 1개의 issue 받아오기                             |
 | /title/:idx   | PUT    | idx로 issue title 수정                           |
 | /content/:idx | PUT    | idx로 issue content 수정                         |
-| /:idx         | DELETE | idx로 issue 삭제                                 |
 | /             | POST   | 새로운 issue 생성                                |
 | /open         | PUT    | issue idx들을 이용, issue의 상태를 Open으로 변경 |
 | /closed       | PUT    | issue idx들을 이용, issue의 상태를 Open으로 변경 |
 | /image        | POST   | 이미지 추가                                      |
 
 - `/list`
-  - response
+    <details>
+    <summary> <b>response</b> </summary> 
 
-```
-[
+    ```javascript
+    [
+        {
+            "idx": 1,
+            "title": "title1",
+            "createdTime": "2020-11-02T09:28:04.000Z",
+            "closedTime": null,
+            "status": true,
+            "authorUser": {
+                "idx": 1,
+                "userId": "test"
+            },
+            "assigneeUser": [
+                {
+                    "idx": 1,
+                    "userId": "test",
+                    "assignees": {
+                        "issueIdx": 1,
+                        "userIdx": 1
+                    }
+                }
+            ],
+            "labels": [
+                {
+                    "idx": 1,
+                    "title": "backend",
+                    "color": "green",
+                    "description": "백앤드 태그입니다.",
+                    "issueLabel": {
+                        "issueIdx": 1,
+                        "labelIdx": 1
+                    }
+                },
+                {
+                    "idx": 2,
+                    "title": "frontend",
+                    "color": "blue",
+                    "description": "프론트앤드 테그입니다.",
+                    "issueLabel": {
+                        "issueIdx": 1,
+                        "labelIdx": 2
+                    }
+                },
+                {
+                    "idx": 3,
+                    "title": "important",
+                    "color": "red",
+                    "description": "중요합니다.",
+                    "issueLabel": {
+                        "issueIdx": 1,
+                        "labelIdx": 3
+                    }
+                },
+                {
+                    "idx": 4,
+                    "title": "error",
+                    "color": "lime",
+                    "description": "에러입니다.",
+                    "issueLabel": {
+                        "issueIdx": 1,
+                        "labelIdx": 4
+                    }
+                }
+            ],
+            "milestone": {
+                "idx": 1,
+                "title": "milestone1",
+                "description": "description1",
+                "dueDate": "2020-11-02T09:28:04.000Z"
+            }
+        },
+        ...
+    ]
+    ```
+    
+    </details>
+
+
+- `/:idx`
+
+    <details>
+        <summary> <b>response</b></summary>
+
+    ```javascript
     {
         "idx": 1,
         "title": "title1",
-        "createdTime": "2020-11-02T09:28:04.000Z",
+        "content": "content1",
+        "createdTime": "2020-10-17T09:52:39.000Z",
         "closedTime": null,
         "status": true,
+        "author": 1,
+        "milestoneIdx": 1,
         "authorUser": {
             "idx": 1,
             "userId": "test"
@@ -70,6 +155,12 @@
                 }
             }
         ],
+        "milestone": {
+            "idx": 1,
+            "title": "milestone1",
+            "description": "description1",
+            "dueDate": "2020-10-27T09:52:39.000Z"
+        },
         "labels": [
             {
                 "idx": 1,
@@ -111,153 +202,107 @@
                     "labelIdx": 4
                 }
             }
-        ],
-        "milestone": {
-            "idx": 1,
-            "title": "milestone1",
-            "description": "description1",
-            "dueDate": "2020-11-02T09:28:04.000Z"
-        }
-    },
-    ...
-]
-```
+        ]
+    }
+    ```
+    
+    </details>
 
-- `/:idx`
-  - response
+- `/title/:idx` 
 
-```
-{
-    "idx": 1,
-    "title": "title1",
-    "content": "content1",
-    "createdTime": "2020-10-17T09:52:39.000Z",
-    "closedTime": null,
-    "status": true,
-    "author": 1,
-    "milestoneIdx": 1,
-    "authorUser": {
-        "idx": 1,
-        "userId": "test"
-    },
-    "assigneeUser": [
-        {
-            "idx": 1,
-            "userId": "test",
-            "assignees": {
-                "issueIdx": 1,
-                "userIdx": 1
-            }
-        }
-    ],
-    "milestone": {
-        "idx": 1,
-        "title": "milestone1",
-        "description": "description1",
-        "dueDate": "2020-10-27T09:52:39.000Z"
-    },
-    "labels": [
-        {
-            "idx": 1,
-            "title": "backend",
-            "color": "green",
-            "description": "백앤드 태그입니다.",
-            "issueLabel": {
-                "issueIdx": 1,
-                "labelIdx": 1
-            }
-        },
-        {
-            "idx": 2,
-            "title": "frontend",
-            "color": "blue",
-            "description": "프론트앤드 테그입니다.",
-            "issueLabel": {
-                "issueIdx": 1,
-                "labelIdx": 2
-            }
-        },
-        {
-            "idx": 3,
-            "title": "important",
-            "color": "red",
-            "description": "중요합니다.",
-            "issueLabel": {
-                "issueIdx": 1,
-                "labelIdx": 3
-            }
-        },
-        {
-            "idx": 4,
-            "title": "error",
-            "color": "lime",
-            "description": "에러입니다.",
-            "issueLabel": {
-                "issueIdx": 1,
-                "labelIdx": 4
-            }
-        }
-    ]
-}
-```
+    <details>
+        <summary><b>세부사항</b></summary>
+        
+    - response
+    ```javascript
+      ture
+    ```
+    - request body
 
-- `/title/:idx` - response
-  `ture` - request body
+    ```javascript
+    {
+        "title":"타이틀"
+    }
+    ```
+    
+    </details>
+    
+- `/content/:idx` 
 
-```
-{
-	"title":"타이틀"
-}
-```
+    <details>
+        <summary><b>세부사항</b></summary>
+        
+    - response
+    ```javascript
+    ture
+    ```
+    - request body
 
-- `/content/:idx` - response
-  `ture` - request body
-
-```
-{
-	"content":"본문"
-}
-```
+    ```javascript
+    {
+        "content":"본문"
+    }
+    ```
+    </details>
 
 - `/open`
-  - response
-    `true`
-  - request
 
-```
-[
-	1,2,3...
-]
-(idx 값)
-```
+    <details>
+        <summary><b>세부사항</b></summary>
+        
+    - response
+        `true`
+    - request
+        ```javascript
+        [
+            1,2,3...
+        ]
+        (idx 값)
+        ```
+
+    </details>
+    
+
 
 - `/closed`
-  - response
-    `true`
-  - request
 
-```
-[
-	1,2,3...
-]
-(idx 값)
-```
+    <details>
+        <summary><b>세부사항</b></summary>
+        
+    - response
+        `true`
+    - request
+        ```javascript
+        [
+            1,2,3...
+        ]
+        (idx 값)
+        ```
+    
+    </details>
+    
 
 - `[POST] /image`
+    <details>
+        <summary><b>세부사항</b></summary>
+
   - request
 
-```json
-// multipart-form-data 형식이어야합니다.
-image:file
-```
+    ```javascript
+    // multipart-form-data 형식이어야합니다.
+    image:file
+    ```
 
--response
+  - response
 
-```json
-{
-  "filename": "[!baP4YQkXVsVW233kvpngLinsEm8=1605083590917]"
-}
-```
+    ```javascript
+    {
+      "filename": "[!baP4YQkXVsVW233kvpngLinsEm8=1605083590917]"
+    }
+    ```
+    
+    </details>
+    <br/>
 
 ## Comment APIs
 
@@ -269,55 +314,71 @@ image:file
 | /list/author/:userIdx | GET    | 유저별 comment 리스트 받아오기  |
 | /                     | POST   | 새로운 comment 생성             |
 | /:idx                 | PUT    | comment 수정                    |
-| /:idx                 | DELETE | comment 삭제                    |
 
 - `/list:issueIdx`
-  - reponse
 
-```json
-[
-  {
-    "idx": 3,
-    "content": "댓글 3등",
-    "createdTime": "2020-10-01T09:52:39.000Z",
-    "user": {
-      "userId": "test"
-    }
-  },
-  {
-    "idx": 10,
-    "content": "댓글 10등",
-    "createdTime": "2020-10-01T09:52:39.000Z",
-    "user": {
-      "userId": "boost"
-    }
-  }
-]
-```
+    <details>
+        <summary><b>response</b></summary> 
+
+    ```javascript
+    [
+      {
+        "idx": 3,
+        "content": "댓글 3등",
+        "createdTime": "2020-10-01T09:52:39.000Z",
+        "user": {
+          "userId": "test"
+        }
+      },
+      {
+        "idx": 10,
+        "content": "댓글 10등",
+        "createdTime": "2020-10-01T09:52:39.000Z",
+        "user": {
+          "userId": "boost"
+        }
+      }
+    ]
+    ```
+    
+    </details>
 
 - `/`
-  - reponse
+
+    <details>
+        <summary><b>세부사항</b></summary> 
+        
+    - response
+    
     `true`
-  - request body
+    - request body
+    
+    ```javascript
+    {
+      "authorIdx": "작성자 Idx",
+      "issueIdx": "작성중인 Issue Idx",
+      "content": "본문"
+    }
+    ```
+    </details>
+    
 
-```json
-{
-  "authorIdx": "작성자 Idx",
-  "issueIdx": "작성중인 Issue Idx",
-  "content": "본문"
-}
-```
+- `/:idx` 
 
-- `/:idx` - reponse
+    <details>
+        <summary><b>세부사항</b></summary> 
+        
+    - reponse
 
-  ```
-  `true`
-  ```
+      ```
+      `true`
+      ```
 
-- request
-  ```json
-  {"content": "본문"}
-  ```
+    - request
+      ```json
+      {"content": "본문"}
+      ```
+    </details>
 
 ## Author APIs
 
@@ -328,15 +389,18 @@ image:file
 | /list | GET    | Author 리스트 받아오기 |
 
 - `/list`
-  - response
+    <details>
+    <summary><b>response</b></summary>
 
-```
-[
-  {"userId": "boost"},
-  {"userId": "camp@connect.com"},
-  {"userId": "test"}
-]
-```
+    ```
+    [
+        {"userId": "boost"},
+        {"userId": "camp@connect.com"},
+        {"userId": "test"}
+    ]
+    ```
+
+    </details>
 
 ## Label APIs
 
@@ -350,22 +414,31 @@ image:file
 | /:idx | DELETE | Label 삭제            |
 
 - `/list`
-  - response
 
-```json
-[
-    {
+    <details>
+        <summary><b>response</b></summary>
+
+    ```javascript    
+    [
+        {
         "idx": 1,
         "title": "backend",
         "color": "green",
         "description": "백앤드 태그입니다."
-    },
-    ...
-]
-```
+        },
+        ...
+    ]
+    ```
 
+    </details>
+    
+    
 - `[POST]/`
-  - request
+
+    <details>
+        <summary><b>세부사항</b></summary>
+        
+    - request
     ```json
     {
       "title": string,
@@ -373,15 +446,20 @@ image:file
       "color": string
     }
     ```
-  - response
+    - response 
     ```json
     {
       "result": true
     }
     ```
+    </details>
+    
 - `[PUT]/:idx`
 
-  - request
+    <details>
+    <summary><b>세부사항</b></summary>
+        
+    - request
     ```json
     {
       "title": string,
@@ -389,24 +467,33 @@ image:file
       "color": string
     }
     ```
-  - response
+    - response
+  
     ```json
     {
       "result": true
     }
     ```
+    
+    </details>
 
 - `[DELETE]/:idx`
-  - request
+  
+    <details>
+        <summary><b>세부사항</b></summary>
+    - request 
+    
     ```javascript
     //no body needed
     ```
-  - response
+    - response
+    
     ```json
     {
       "result": true
     }
     ```
+    </details>
 
 ## Milestone APIs
 
@@ -421,106 +508,133 @@ image:file
 | /close | PUT    | 마일스톤 닫음             |
 
 - `[PUT]/close`
-  - request
+    <details>
+    <summary><b>request</b></summary>
+        
+    ```javascript
+    {
+        "id": number
+    }
+    ```
+    
+    </details>
 
-```json
-{
-  "id": number
-}
-```
-
-- response
-
-```json
-{
-  "closedMilestone": [1]
-}
-```
+    <details>
+        <summary><b>response</b></summary>
+        
+    ```javascript
+    {
+      "closedMilestone": [1]
+    }
+    ```
+    
+    </details>
 
 - `[PUT] /:idx`
-  - request
+    <details>
+        <summary><b>request</b></summary>
+        
+    ```javascript
+    {
+      "title": string,
+      "description": string,
+      "dueDate": dateFormat
+    }
+    ```
+    
+    </details>
 
-```json
-{
-  "title": string,
-  "description": string,
-  "dueDate": dateFormat
-}
-```
-
-- response
-
-```json
-{
-  "updatedMilestone": [1]
-}
-```
+    <details>
+        <summary><b>response</b></summary>
+        
+    ```javascript
+    {
+        "updatedMilestone": [1]
+    }
+    ```
+        
+    </details>
 
 - `[DELETE] /:idx`
-  - request
+    <details>
+        <summary><b>request</b></summary>
+        
+    ```javascript
+        no body
+    ```
+    
+    </details>
 
-```json
-no body
-```
-
-- response
-
-```json
-{
-  "deletedMilestone": 1
-}
-```
+    <details>
+        <summary><b>response</b></summary>
+        
+    ```javascript
+    {
+      "deletedMilestone": 1
+    }
+    ```
+    
+    </details>
 
 - `/list/`
-  - response
-
-```
-[
-    {
-        "idx": 1,
-        "title": "milestone1",
-        "description": "description1",
-        "dueDate": "2020-11-02T09:28:04.000Z",
-        "opened":true,
-        "openedIssues":4,
-        "closedIssues":2
-    },
-    {
-        "idx": 2,
-        "title": "milestone2",
-        "description": "description2",
-        "dueDate": "2020-11-02T09:28:04.000Z",
-        "opened":true,
-        "openedIssues":4,
-        "closedIssues":2
-    }
-]
-```
+    <details>
+        <summary><b>response</b></summary>
+        
+    ```javascript
+    [
+        {
+            "idx": 1,
+            "title": "milestone1",
+            "description": "description1",
+            "dueDate": "2020-11-02T09:28:04.000Z",
+            "opened":true,
+            "openedIssues":4,
+            "closedIssues":2
+        },
+        {
+            "idx": 2,
+            "title": "milestone2",
+            "description": "description2",
+            "dueDate": "2020-11-02T09:28:04.000Z",
+            "opened":true,
+            "openedIssues":4,
+            "closedIssues":2
+        }
+    ]
+    ```
+    
+    </details>
 
 - `[POST] / `
-  - request
+    <details>
+        <summary><b>request</b></summary>
+        
+    ```javascript
+    {
+      "title":string,
+      "date":dateFormat[optional],
+      "description":string[optional]
+    }
+    ```
+    
+    </details>
 
-```
-{
-  "title":string,
-  "date":dateFormat[optional],
-  "description":string[optional]
-}
-```
+    <details>
+        <summary><b>response</b></summary>
+        
+    ```javascript
+    {
+      "newMilestone": {
+        "opened": true,
+        "idx": 4,
+        "title": "milestone3",
+        "description": "안녕하세요",
+        "dueDate": "2020-11-10T11:50:44.572Z"
+      }
+    }
+    ```
 
-- response
-
-```json
-{
-  "newMilestone": {
-    "opened": true,
-    "idx": 4,
-    "title": "milestone3",
-    "description": "안녕하세요",
-    "dueDate": "2020-11-10T11:50:44.572Z"
-  }
-}
-```
+    </details>
 
 ## Assignee APIs
 
@@ -534,14 +648,19 @@ no body
 | /:idx | DELETE | Assignee 삭제            |
 
 - `/List`
-  - response
+  
+    <details>
+        <summary><b>response</b></summary>
+        
+    ```javascript
+    [
+        {
+            "idx": 2,
+            "userId": "boost"
+        },
+        ...
+    ]
+    ```
+    
+    </details>
 
-```json
-[
-    {
-        "idx": 2,
-        "userId": "boost"
-    },
-    ...
-]
-```
