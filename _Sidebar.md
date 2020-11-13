@@ -42,6 +42,12 @@
 
 <details>
     <summary>Week 3</summary>
+<ul>
+        <li><a href='https://www.notion.so/3-25bf661e6a0640cf98fd9dec4b81fcd8'>스프린트기획(201109)</a></li>
+        <li><a href='https://www.notion.so/Week3-day2-dc183cce51ad4619b2cbe9a3e19eb39a'>회의록(201110)</a></li>
+        <li><a href='https://www.notion.so/Week3-day3-0f795e490cc7481fb020dc6629106364'>회의록(201111)</a></li>
+        <li><a href='https://www.notion.so/Week3-day4-0edccff6d5b54ed2ae7bb39b4ec733d7'>회의록(201112)</a></li>
+    </ul>
 
 
 </details>
