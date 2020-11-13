@@ -1,3 +1,4 @@
+```bash
 #/bin/bash
 REPO=/home/earlyhail/issuetracker
 APP=IssueTracker-39
@@ -38,3 +39,4 @@ pm2 delete $APP
 
 echo "> Start new App"
 pm2 start npm --name $APP -- start
+```
